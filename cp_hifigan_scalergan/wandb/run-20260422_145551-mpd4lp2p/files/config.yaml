@@ -1,0 +1,107 @@
+_wandb:
+    value:
+        cli_version: 0.25.0
+        e:
+            itha2axawwohshgqg56zwkztv9hrvdek:
+                args:
+                    - --wav_dir
+                    - /data/Jayin/neural_atsm/data/LJSpeech/wavs
+                    - --train_filelist
+                    - /data/Jayin/scaler_gan/hifi_gan/LJSpeech-1.1/training.txt
+                    - --val_filelist
+                    - /data/Jayin/scaler_gan/hifi_gan/LJSpeech-1.1/validation.txt
+                    - --cache_dir
+                    - /data/Jayin/scaler_hifi/scaler_gan/cache_scalergan
+                    - --rates
+                    - "0.8"
+                    - "1.2"
+                    - --config
+                    - /data/Jayin/scaler_hifi/scaler_gan/configs/hifi_config.json
+                    - --checkpoint_path
+                    - cp_hifigan_scalergan
+                    - --training_epochs
+                    - "3100"
+                    - --checkpoint_interval
+                    - "5000"
+                    - --summary_interval
+                    - "100"
+                    - --validation_interval
+                    - "1000"
+                    - --stdout_interval
+                    - "5"
+                    - --viz_interval
+                    - "50"
+                    - --wandb_project
+                    - hifigan-scalergan
+                codePath: scaler_hifi/train_hifigan_tsm.py
+                codePathLocal: train_hifigan_tsm.py
+                cpu_count: 10
+                cpu_count_logical: 20
+                cudaVersion: "12.2"
+                disk:
+                    /:
+                        total: "195722883072"
+                        used: "30408773632"
+                email: jk873@snu.edu.in
+                executable: /home/wtc2/miniconda3/bin/python3
+                git:
+                    commit: fa4ee65e6a975090f9fddcc293c1d451d83e48f5
+                    remote: https://github.com/MLSpeech/scaler_gan.git
+                gpu: NVIDIA TITAN X (Pascal)
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Pascal
+                      cudaCores: 3584
+                      memoryTotal: "12884901888"
+                      name: NVIDIA TITAN X (Pascal)
+                      uuid: GPU-4b2edef7-aa10-c697-0655-f32dea75f6ff
+                host: wtc2-server
+                memory:
+                    total: "101164064768"
+                os: Linux-6.8.0-101-generic-x86_64-with-glibc2.35
+                program: /data/Jayin/scaler_hifi/train_hifigan_tsm.py
+                python: CPython 3.11.5
+                root: cp_hifigan_scalergan
+                startedAt: "2026-04-22T09:25:51.359997Z"
+                writerId: itha2axawwohshgqg56zwkztv9hrvdek
+        m: []
+        python_version: 3.11.5
+        t:
+            "1":
+                - 1
+                - 2
+                - 3
+                - 5
+                - 53
+            "2":
+                - 1
+                - 2
+                - 3
+                - 5
+                - 53
+            "3":
+                - 13
+                - 16
+                - 61
+            "4": 3.11.5
+            "5": 0.25.0
+            "12": 0.25.0
+            "13": linux-x86_64
+batch_size:
+    value: 16
+cache_dir:
+    value: /data/Jayin/scaler_hifi/scaler_gan/cache_scalergan
+learning_rate:
+    value: 0.0002
+num_mels:
+    value: 80
+rates:
+    value:
+        - 0.8
+        - 1.2
+sampling_rate:
+    value: 22050
+segment_size:
+    value: 8192
+training_epochs:
+    value: 3100
